@@ -13,6 +13,6 @@ new
    * download and unzip the wlp to `start.openliberty.io/target/liberty` directory, 
    * create the defaultServer, copy the server.xml to `start.openliberty.io/target/liberty/wlp/usr/servers/defaultServer` directory, 
    * copy the .war to the apps directory of the server and start the server
-1. Visit https://losthost:9443/api/start/info to confirm the API is healthy
-1. To test the `app-name.zip` generated using `maven`, use the query params for ex. https://losthost:9443/api/start?a=app-name&b=maven&e=9.1&g=com.demo&j=8&m=5.0 
-1. To test the `app-name.zip` generated using `gradle`, use the query params for ex. https://losthost:9443/api/start?a=app-name&b=gradle&e=9.1&g=com.demo&j=8&m=5.0
+1. Visit https://localhost:9443/api/start/info to confirm the API is healthy
+1. To test the `app-name.zip` generated using `maven`, use the query params for ex. https://localhost:9443/api/start?a=app-name&b=maven&e=9.1&g=com.demo&j=8&m=5.0 
+1. To test the `app-name.zip` generated using `gradle`, use the query params for ex. https://localhost:9443/api/start?a=app-name&b=gradle&e=9.1&g=com.demo&j=8&m=5.0
