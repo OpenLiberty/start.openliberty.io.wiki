@@ -6,7 +6,7 @@
 
 -----------------------
 new
-1. In `start.openliberty.io/` directory, run `mvn liberty:dev` 
+1. Run `mvn liberty:dev` 
 1. this will do the following: 
    * build the `openliberty-starter-1.0-SNAPSHOT.war`
    * download and unzip the wlp to `start.openliberty.io/target/liberty` directory, 
