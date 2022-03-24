@@ -6,8 +6,9 @@
 
 -----------------------
 new
-1. Run `mvn liberty:dev` 
-1. this will do the following: 
+1. Run `mvn liberty:dev`
+
+   This will do the following: 
    * build the `openliberty-starter-1.0-SNAPSHOT.war`
    * download and unzip the wlp to `start.openliberty.io/target/liberty` directory, 
    * create the defaultServer, copy the server.xml to `start.openliberty.io/target/liberty/wlp/usr/servers/defaultServer` directory, 
