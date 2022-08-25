@@ -17,3 +17,12 @@ New
 1. Visit https://localhost:9443/api/start/info to confirm the API is healthy
 1. To test the `app-name.zip` generated using `maven`, use the query params for ex. https://localhost:9443/api/start?a=app-name&b=maven&e=9.1&g=com.demo&j=8&m=5.0 
 1. To test the `app-name.zip` generated using `gradle`, use the query params for ex. https://localhost:9443/api/start?a=app-name&b=gradle&e=9.1&g=com.demo&j=8&m=5.0
+
+------------------------
+To test the download app-name.zip
+1. Unzip the downloaded `app-name.zip`
+1. Add the `PropertiesResource.java` to `src/main/java/com/demo/rest` from [sample](https://openliberty.io/guides/rest-intro.html)
+1. Run `gradlew libertyDev` or `mvnw liberty:dev`
+1. Check the splash page http://localhost:9080
+1. Go to http://localhost:9080/openapi/ui/
+1. Go to http://localhost:9080/app-name/api/properties
