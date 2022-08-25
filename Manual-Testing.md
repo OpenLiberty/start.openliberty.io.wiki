@@ -20,7 +20,7 @@ New
 
 ------------------------
 To test the download app-name.zip
-1. Unzip the downloaded `app-name.zip`
+1. Unzip the downloaded `app-name.zip` & cd to inside the app-name directory
 1. Add the `PropertiesResource.java` to `src/main/java/com/demo/rest` from [sample](https://openliberty.io/guides/rest-intro.html)
 1. Run `gradlew libertyDev` or `mvnw liberty:dev`
 1. Check the splash page http://localhost:9080
