@@ -1,11 +1,9 @@
 1. In Starter repo - [`start.openliberty.io/server.xml`](http://start.openliberty.io/server.xml) add in
-    `<cors allowedOrigins=“http://localhost:4000/,….`.
-2. cd `start.openliberty.io`> and then run the command `mvn -B package`
-3. copy `openliberty-starter-1.0-SNAPSHOT.war` from `start.openliberty.io/target/` and paste inside starter server ie;  starter/apps/openliberty-starter-1.0-SNAPSHOT.war
-4. As step1 make change inside `starter/server.xml` where Starter Server is created
-5. At `Openlibertyio` repo `src/main/content/_assets/js/builds.js`
-   change this line as var starter_domain = 
-    isStagingSite() ? 'https://staging-starter.mybluemix.net' : 'https://localhost:9443'`
-6. In `scripts/jekyll_serve_dev.sh` change `0.0.0.0` as `localhost` for consistency
-7. Run Starter server `./server run starter` which runs in port `9443`
-8. Now run openlibertyio site `rm -rf _site && ./scripts/jekyll_serve_dev.sh` which runs in port `4000`
+    `<cors allowedOrigins=“http://localhost:4000,….`.
+2. cd `start.openliberty.io`> and then run the command `mvn liberty:dev` which will start the starter at https://localhost:9443/api/start/info
+3. Just like in step1 make the same change inside `start.openliberty.io/target/liberty/wlp/usr/servers/defaultServer/server.xml` where the server is created
+4. In `openliberty.io` repo `src/main/content/_assets/js/builds.js`
+   change the end of the line that starts with **var starter_domain =** from `https://start.openliberty.io` to `https://localhost:9443`
+5. In `scripts/jekyll_serve_dev.sh` change `0.0.0.0` to `localhost` for consistency
+6. Now in openliberty.io root, execute `rm -rf _site && ./scripts/jekyll_serve_dev.sh` which runs the website at port `4000`
+7. Go to http://localhost:4000/start to see your locally running code
